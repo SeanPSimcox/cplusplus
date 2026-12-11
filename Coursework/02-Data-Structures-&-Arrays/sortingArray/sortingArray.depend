@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1727653753 source:c:\users\shash\onedrive\documents\codeblocksprojects\sortingarray\main.cpp
+	<iostream>
+	"sorter.hpp"
+
+1727742818 source:c:\users\shash\onedrive\documents\codeblocksprojects\sortingarray\sorter.cpp
+	<iostream>
+	"sorter.hpp"
+
+1727653753 c:\users\shash\onedrive\documents\codeblocksprojects\sortingarray\sorter.hpp
+

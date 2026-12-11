@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1728349588 source:c:\users\shash\onedrive\documents\codeblocksprojects\phonebook\contacts.cpp
+	<iostream>
+	"contacts.hpp"
+	<algorithm>
+	<cctype>
+
+1728349709 c:\users\shash\onedrive\documents\codeblocksprojects\phonebook\contacts.hpp
+	<string>
+
+1728349588 source:c:\users\shash\onedrive\documents\codeblocksprojects\phonebook\main.cpp
+	<iostream>
+	"contacts.hpp"
+	<string>
+

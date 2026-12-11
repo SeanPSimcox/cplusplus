@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="ElectronicStore" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/ElectronicStore" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/ElectronicStore" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="CashRegister.cpp" />
+		<Unit filename="CashRegister.hpp" />
+		<Unit filename="Computer.cpp" />
+		<Unit filename="Computer.hpp" />
+		<Unit filename="Electronics.cpp" />
+		<Unit filename="Electronics.hpp" />
+		<Unit filename="InvalidDataException.cpp" />
+		<Unit filename="InvalidDataException.hpp" />
+		<Unit filename="Inventory.cpp" />
+		<Unit filename="Inventory.hpp" />
+		<Unit filename="InventoryException.cpp" />
+		<Unit filename="InventoryException.hpp" />
+		<Unit filename="Mobile.cpp" />
+		<Unit filename="Mobile.hpp" />
+		<Unit filename="Printer.cpp" />
+		<Unit filename="Printer.hpp" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

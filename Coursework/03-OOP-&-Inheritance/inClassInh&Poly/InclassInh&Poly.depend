@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1731888679 source:c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\account.cpp
+	"Account.hpp"
+
+1731889218 source:c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\check.cpp
+	"Check.hpp"
+
+1731889218 source:c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\credit.cpp
+	"Credit.hpp"
+
+1731889127 source:c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\main.cpp
+	"Check.hpp"
+	"Credit.hpp"
+	<iostream>
+	<vector>
+	<cstdlib>
+
+1731887740 c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\account.hpp
+	<iostream>
+
+1731887740 c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\check.hpp
+	"Account.hpp"
+	<string>
+
+1731887740 c:\users\shash\onedrive\documents\codeblocksprojects\inclassinh&poly\credit.hpp
+	"Account.hpp"
+	<string>
+

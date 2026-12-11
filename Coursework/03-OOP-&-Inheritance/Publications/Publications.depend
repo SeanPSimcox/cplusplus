@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1730137461 source:c:\users\shash\onedrive\documents\codeblocksprojects\publications\novel.cpp
+	"Novel.hpp"
+	<iostream>
+
+1730137461 c:\users\shash\onedrive\documents\codeblocksprojects\publications\novel.hpp
+	<string>
+	<iostream>
+
+1730138838 source:c:\users\shash\onedrive\documents\codeblocksprojects\publications\main.cpp
+	<iostream>
+	"Novel.hpp"
+	"Textbook.hpp"
+
+1730137639 c:\users\shash\onedrive\documents\codeblocksprojects\publications\textbook.hpp
+	<string>
+	<iostream>
+
+1730136456 source:c:\users\shash\onedrive\documents\codeblocksprojects\publications\textbook.cpp
+	"Textbook.hpp"
+	<iostream>
+

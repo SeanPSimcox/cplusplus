@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1729544301 source:c:\users\shash\onedrive\documents\codeblocksprojects\midtermpractice1\cruiseship.cpp
+	<iostream>
+	"CruiseShip.hpp"
+
+1729714948 source:c:\users\shash\onedrive\documents\codeblocksprojects\midtermpractice1\main.cpp
+	<iostream>
+	"CargoShip.hpp"
+	"CruiseShip.hpp"
+
+1729713923 source:c:\users\shash\onedrive\documents\codeblocksprojects\midtermpractice1\cargoship.cpp
+	<iostream>
+	"CargoShip.hpp"
+
+1729713914 c:\users\shash\onedrive\documents\codeblocksprojects\midtermpractice1\cargoship.hpp
+	<string>
+
+1729544350 c:\users\shash\onedrive\documents\codeblocksprojects\midtermpractice1\cruiseship.hpp
+	<string>
+

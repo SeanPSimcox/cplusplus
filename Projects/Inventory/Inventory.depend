@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1731379871 source:c:\users\shash\onedrive\documents\codeblocksprojects\inventory\main.cpp
+	"Inventory.hpp"
+	<iostream>
+	<fstream>
+
+1731379021 c:\users\shash\onedrive\documents\codeblocksprojects\inventory\inventory.hpp
+	<fstream>
+	<string>
+
+1731380180 source:c:\users\shash\onedrive\documents\codeblocksprojects\inventory\inventory.cpp
+	"Inventory.hpp"
+	<iostream>
+	<iomanip>
+

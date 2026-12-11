@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1732737630 source:c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\cargoship.cpp
+	<iostream>
+	"CargoShip.hpp"
+
+1732737243 source:c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\cruiseship.cpp
+	<iostream>
+	"CruiseShip.hpp"
+
+1732738830 source:c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\main.cpp
+	<iostream>
+	<vector>
+	"Ship.hpp"
+	"CruiseShip.hpp"
+	"CargoShip.hpp"
+	<cstdlib>
+
+1732737040 source:c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\ship.cpp
+	<iostream>
+	"Ship.hpp"
+
+1732733449 c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\ship.hpp
+	<string>
+	"ShipDetails.hpp"
+
+1732733394 c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\shipdetails.hpp
+
+1732737040 c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\cruiseship.hpp
+	"Ship.hpp"
+
+1732737664 c:\users\shash\onedrive\documents\codeblocksprojects\shipinhpoly\cargoship.hpp
+	"Ship.hpp"
+

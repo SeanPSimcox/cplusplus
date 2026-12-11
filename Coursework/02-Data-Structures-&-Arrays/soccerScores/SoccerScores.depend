@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1730336312 source:c:\users\shash\onedrive\documents\codeblocksprojects\soccerscores\main.cpp
+	"Player.hpp"
+	<iostream>
+
+1730334657 source:c:\users\shash\onedrive\documents\codeblocksprojects\soccerscores\player.cpp
+	"Player.hpp"
+	<iostream>
+	<iomanip>
+	<limits>
+
+1730334617 c:\users\shash\onedrive\documents\codeblocksprojects\soccerscores\player.hpp
+	<string>
+

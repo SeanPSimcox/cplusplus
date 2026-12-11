@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1726670581 source:c:\users\shash\onedrive\documents\codeblocksprojects\rpsgame\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<cctype>
+

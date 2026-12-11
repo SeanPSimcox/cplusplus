@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1728322035 source:c:\users\shash\onedrive\documents\codeblocksprojects\stringexcercise\main.cpp
+	<iostream>
+	<cctype>
+	<algorithm>
+

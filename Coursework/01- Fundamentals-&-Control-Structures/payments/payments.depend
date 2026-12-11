@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1730080242 source:c:\users\shash\onedrive\documents\codeblocksprojects\payments\main.cpp
+	<iostream>
+	"Credit.hpp"
+	"Check.hpp"
+
+1730079259 source:c:\users\shash\onedrive\documents\codeblocksprojects\payments\credit.cpp
+	"Credit.hpp"
+	<iostream>
+
+1730079259 c:\users\shash\onedrive\documents\codeblocksprojects\payments\credit.hpp
+	<string>
+	<iostream>
+
+1730078908 source:c:\users\shash\onedrive\documents\codeblocksprojects\payments\check.cpp
+	"Check.hpp"
+	<iostream>
+
+1730078908 c:\users\shash\onedrive\documents\codeblocksprojects\payments\check.hpp
+	<string>
+	<iostream>
+

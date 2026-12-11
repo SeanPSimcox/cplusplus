@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1728867022 source:c:\users\shash\onedrive\documents\codeblocksprojects\testscores\testscores.cpp
+	"TestScores.hpp"
+	<iostream>
+	<memory>
+
+1728867053 c:\users\shash\onedrive\documents\codeblocksprojects\testscores\testscores.hpp
+	<memory>
+
+1728866728 source:c:\users\shash\onedrive\documents\codeblocksprojects\testscores\main.cpp
+	<iostream>
+	"TestScores.hpp"
+	<memory>
+

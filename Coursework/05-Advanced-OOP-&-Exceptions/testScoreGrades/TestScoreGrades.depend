@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1732898954 source:c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\negativescore.cpp
+	"NegativeScore.hpp"
+
+1732898954 c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\negativescore.hpp
+	"ScoreException.hpp"
+
+1732898954 c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\scoreexception.hpp
+	<string>
+
+1732899854 source:c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\toolargescore.cpp
+	"TooLargeScore.hpp"
+
+1732899854 c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\toolargescore.hpp
+	"ScoreException.hpp"
+
+1732908218 source:c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\main.cpp
+	<iostream>
+	"TestScore.hpp"
+	"NegativeScore.hpp"
+	"TooLargeScore.hpp"
+	"ScoreException.hpp"
+
+1732907893 c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\testscore.hpp
+	<string>
+	<sstream>
+	"NegativeScore.hpp"
+	"TooLargeScore.hpp"
+	"TestScore.tpp"
+
+1732907900 c:\users\shash\onedrive\documents\codeblocksprojects\testscoregrades\testscore.tpp
+	"TestScore.hpp"
+

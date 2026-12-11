@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1732149209 source:c:\users\shash\onedrive\documents\codeblocksprojects\customerdata\customerdata.cpp
+	"CustomerData.hpp"
+
+1732148692 source:c:\users\shash\onedrive\documents\codeblocksprojects\customerdata\main.cpp
+	<iostream>
+	<cstdlib>
+	"CustomerData.hpp"
+
+1732144329 source:c:\users\shash\onedrive\documents\codeblocksprojects\customerdata\persondata.cpp
+	"PersonData.hpp"
+
+1732144810 c:\users\shash\onedrive\documents\codeblocksprojects\customerdata\persondata.hpp
+	<string>
+
+1732149148 c:\users\shash\onedrive\documents\codeblocksprojects\customerdata\customerdata.hpp
+	"PersonData.hpp"
+

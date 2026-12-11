@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1727914432 source:c:\users\shash\onedrive\documents\codeblocksprojects\corporatesalesrecords\main.cpp
+	<iostream>
+	"sales.hpp"
+	<string>
+	<iomanip>
+
+1727914432 c:\users\shash\onedrive\documents\codeblocksprojects\corporatesalesrecords\sales.hpp
+
+1727914432 source:c:\users\shash\onedrive\documents\codeblocksprojects\corporatesalesrecords\sales.cpp
+	"sales.hpp"
+	<iostream>
+

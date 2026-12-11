@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1727124133 source:c:\users\shash\onedrive\documents\codeblocksprojects\initial1\main.cpp
+	"func.hpp"
+
+1727124055 c:\users\shash\onedrive\documents\codeblocksprojects\initial1\func.hpp
+
+1727812342 source:c:\users\shash\onedrive\documents\codeblocksprojects\initial1\func.cpp
+	<iostream>
+	"func.hpp"
+

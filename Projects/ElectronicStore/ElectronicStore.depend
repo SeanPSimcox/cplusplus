@@ -1,0 +1,96 @@
+# depslib dependency file v1.0
+1733004240 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\computer.cpp
+	"Computer.hpp"
+	<iomanip>
+	<sstream>
+
+1733179365 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\main.cpp
+	<iostream>
+	<memory>
+	<iomanip>
+	<cstdlib>
+	"Computer.hpp"
+	"Printer.hpp"
+	"Mobile.hpp"
+	"Inventory.hpp"
+	"CashRegister.hpp"
+	"InventoryException.hpp"
+	"InvalidDataException.hpp"
+
+1733004240 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\mobile.cpp
+	"Mobile.hpp"
+	<iomanip>
+	<sstream>
+
+1733004312 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\printer.cpp
+	"Printer.hpp"
+	<iomanip>
+	<sstream>
+
+1732993746 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\electronics.cpp
+	"Electronics.hpp"
+	<iomanip>
+	<sstream>
+
+1732986164 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\electronics.hpp
+	<string>
+
+1732986164 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\computer.hpp
+	"Electronics.hpp"
+
+1732986635 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\printer.hpp
+	"Electronics.hpp"
+
+1732990740 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\mobile.hpp
+	"Electronics.hpp"
+	<string>
+
+1733008971 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\inventory.cpp
+	"Inventory.hpp"
+	<iostream>
+	<iomanip>
+
+1733008971 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\inventory.hpp
+	<vector>
+	<memory>
+	"Electronics.hpp"
+
+1733179146 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\invaliddataexception.cpp
+	"InvalidDataException.hpp"
+
+1733179146 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\invaliddataexception.hpp
+	<exception>
+	<string>
+
+1733008971 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\cashregister.cpp
+	"CashRegister.hpp"
+	"InventoryException.hpp"
+	<iostream>
+	<stdexcept>
+
+1733000234 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\cashregister.hpp
+	"Inventory.hpp"
+	<vector>
+	<memory>
+
+1733179146 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\inventoryexception.cpp
+	"InventoryException.hpp"
+
+1733179146 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\inventoryexception.hpp
+	<exception>
+	<string>
+
+1733008971 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\exceptions\invaliddataexception.cpp
+	"InvalidDataException.hpp"
+
+1733008971 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\exceptions\invaliddataexception.hpp
+	<exception>
+	<string>
+
+1732992261 source:c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\exceptions\inventoryexception.cpp
+	"InventoryException.hpp"
+
+1732992261 c:\users\shash\onedrive\documents\codeblocksprojects\electronicstore\exceptions\inventoryexception.hpp
+	<exception>
+	<string>
+

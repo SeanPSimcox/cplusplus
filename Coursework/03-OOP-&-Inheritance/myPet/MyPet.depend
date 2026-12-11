@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1728937106 source:c:\users\shash\onedrive\documents\codeblocksprojects\mypet\main.cpp
+	<iostream>
+	"Dog.hpp"
+
+1729111264 c:\users\shash\onedrive\documents\codeblocksprojects\mypet\dog.hpp
+	<string>
+
+1729111264 source:c:\users\shash\onedrive\documents\codeblocksprojects\mypet\dog.cpp
+	"Dog.hpp"
+	<iostream>
+
